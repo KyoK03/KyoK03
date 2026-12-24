@@ -1,6 +1,6 @@
 ## 👨‍💻 About me
 
-Разработчик Python/C++. Создаю backend-сервисы, десктопные приложения на Qt и инструменты автоматизации.
+Python/C++ developer. I build backend services, desktop applications using Qt, and automation tools.
 
 ## 🛠 Skills
 
