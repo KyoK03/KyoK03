@@ -1,5 +1,16 @@
 ## Hi there 👋
 
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/KyoK03/KyoK03/output/github-snake-dark.svg"
+  />
+  <img
+    alt="GitHub contributions"
+    src="https://raw.githubusercontent.com/KyoK03/KyoK03/output/github-snake.svg"
+  />
+</picture>
+
 <!--
 **KyoK03/KyoK03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
