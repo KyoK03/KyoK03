@@ -2,6 +2,9 @@
 
 Python/C++ developer. I build backend services, desktop applications using Qt, and automation tools.
 
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/KyokoWork)
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/максим-юденич-59468137b/)
+
 ## 🛠 Skills
 
 <div align="center">
@@ -81,10 +84,14 @@ Python/C++ developer. I build backend services, desktop applications using Qt, a
 
 ###
 
-## 🔗 Links
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/KyokoWork)
-
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/максим-юденич-59468137b/)
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=KyoK03&show_icons=true&include_all_commits=true&theme=radical">
+    <img height="150" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=KyoK03&show_icons=true&include_all_commits=true&theme=radical">
+  </a>
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=KyoK03&layout=compact&langs_count=4&theme=radical">
+    <img height="150" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=KyoK03&layout=compact&langs_count=4&theme=radical">
+  </a>
+</p>
 
 ![GitHub contribution grid snake animation](https://raw.githubusercontent.com/KyoK03/KyoK03/output/github-snake-dark.svg#gh-dark-mode-only)
 ![GitHub contribution grid snake animation](https://raw.githubusercontent.com/KyoK03/KyoK03/output/github-snake.svg#gh-light-mode-only)
