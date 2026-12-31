@@ -1,4 +1,4 @@
-name: generate animation
+name: Update profile cards and snake
 
 on:
   # run automatically every 12 hours
@@ -8,18 +8,17 @@ on:
   # allows to manually run the job at any time
   workflow_dispatch:
 
-  # run on every push on the master branch
   push:
     branches:
       - main
-      
+
 permissions:
   contents: write
-      
+
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
 
     steps:
       # generates a snake game from a github user (<github_user_name>) contributions graph, output a svg animation at <svg_out_path>
@@ -30,9 +29,34 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-      # push the content of <build_dir> to a branch
-      # the content will be available at https://raw.githubusercontent.com/<github_user>/<repository>/<target_branch>/<file> , or as github page
-      - name: push github-contribution-grid-snake.svg to the output branch
+      - name: Check access to private repository statistics
+        env:
+          STATS_TOKEN: ${{ secrets.STATS_TOKEN }}
+        run: |
+          if [ -z "$STATS_TOKEN" ]; then
+            echo "::error::Set the STATS_TOKEN repository secret before generating private stats."
+            exit 1
+          fi
+
+      - name: Generate GitHub stats
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=radical
+          path: dist/stats.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Generate top languages
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&theme=radical
+          path: dist/top-langs.svg
+          token: ${{ secrets.STATS_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Publish all four SVGs to the output branch
         uses: crazy-max/ghaction-github-pages@v2.6.0
         with:
           target_branch: output
