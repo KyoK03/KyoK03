@@ -85,11 +85,11 @@ Python/C++ developer. I build backend services, desktop applications using Qt, a
 ###
 
 <p align="center">
-  <a href="https://github-stats-extended.vercel.app/api?username=KyoK03&show_icons=true&include_all_commits=true&theme=radical">
-    <img height="150" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=KyoK03&show_icons=true&include_all_commits=true&theme=radical">
+  <a href="https://raw.githubusercontent.com/KyoK03/KyoK03/output/stats.svg">
+    <img height="150" alt="GitHub Stats" src="https://raw.githubusercontent.com/KyoK03/KyoK03/output/stats.svg">
   </a>
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=KyoK03&layout=compact&langs_count=4&theme=radical">
-    <img height="150" alt="Most Used Languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=KyoK03&layout=compact&langs_count=4&theme=radical">
+  <a href="https://raw.githubusercontent.com/KyoK03/KyoK03/output/top-langs.svg">
+    <img height="150" alt="Most Used Languages" src="https://raw.githubusercontent.com/KyoK03/KyoK03/output/top-langs.svg">
   </a>
 </p>
 
